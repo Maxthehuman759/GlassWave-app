@@ -1,0 +1,6 @@
+{
+  "name": "Glasswave",
+  "description": "Architectural kiln-cast wave glass panels, acoustic partitions, and sculptural lighting for contemporary spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
